@@ -1,0 +1,1 @@
+Implementação de Steering Behaviors para personagens autônomos usando Python e Pygame. Este projeto demonstra técnicas de movimentação e tomada de decisão de personagens, como seek, flee, wander, pursue e outros comportamentos clássicos de IA para jogos.
